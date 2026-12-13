@@ -1,0 +1,106 @@
+[
+  {
+    "NAME": "STUDY",
+    "TYPE": 2,
+    "LENGTH": 14,
+    "VARNUM": 1,
+    "LABEL": "",
+    "FORMAT": ""
+  },
+  {
+    "NAME": "PATNUM",
+    "TYPE": 2,
+    "LENGTH": 10,
+    "VARNUM": 2,
+    "LABEL": "",
+    "FORMAT": ""
+  },
+  {
+    "NAME": "IT_AGE",
+    "TYPE": 1,
+    "LENGTH": 8,
+    "VARNUM": 3,
+    "LABEL": "",
+    "FORMAT": ""
+  },
+  {
+    "NAME": "IT_SEX",
+    "TYPE": 2,
+    "LENGTH": 8,
+    "VARNUM": 4,
+    "LABEL": "",
+    "FORMAT": ""
+  },
+  {
+    "NAME": "IT_ETHNIC",
+    "TYPE": 2,
+    "LENGTH": 24,
+    "VARNUM": 5,
+    "LABEL": "",
+    "FORMAT": ""
+  },
+  {
+    "NAME": "IT_RACE",
+    "TYPE": 2,
+    "LENGTH": 34,
+    "VARNUM": 6,
+    "LABEL": "",
+    "FORMAT": ""
+  },
+  {
+    "NAME": "COUNTRY",
+    "TYPE": 2,
+    "LENGTH": 5,
+    "VARNUM": 7,
+    "LABEL": "",
+    "FORMAT": ""
+  },
+  {
+    "NAME": "PLANNED_ARM",
+    "TYPE": 2,
+    "LENGTH": 16,
+    "VARNUM": 8,
+    "LABEL": "",
+    "FORMAT": ""
+  },
+  {
+    "NAME": "PLANNED_ARMCD",
+    "TYPE": 2,
+    "LENGTH": 10,
+    "VARNUM": 9,
+    "LABEL": "",
+    "FORMAT": ""
+  },
+  {
+    "NAME": "ACTUAL_ARM",
+    "TYPE": 2,
+    "LENGTH": 16,
+    "VARNUM": 10,
+    "LABEL": "",
+    "FORMAT": ""
+  },
+  {
+    "NAME": "ACTUAL_ARMCD",
+    "TYPE": 2,
+    "LENGTH": 10,
+    "VARNUM": 11,
+    "LABEL": "",
+    "FORMAT": ""
+  },
+  {
+    "NAME": "COL_DT",
+    "TYPE": 2,
+    "LENGTH": 12,
+    "VARNUM": 12,
+    "LABEL": "",
+    "FORMAT": ""
+  },
+  {
+    "NAME": "IC_DT",
+    "TYPE": 2,
+    "LENGTH": 12,
+    "VARNUM": 13,
+    "LABEL": "",
+    "FORMAT": ""
+  }
+]

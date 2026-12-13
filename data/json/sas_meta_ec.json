@@ -1,0 +1,114 @@
+[
+  {
+    "NAME": "STUDY",
+    "TYPE": 2,
+    "LENGTH": 14,
+    "VARNUM": 1,
+    "LABEL": "",
+    "FORMAT": ""
+  },
+  {
+    "NAME": "PATNUM",
+    "TYPE": 2,
+    "LENGTH": 10,
+    "VARNUM": 2,
+    "LABEL": "",
+    "FORMAT": ""
+  },
+  {
+    "NAME": "VISITNAME",
+    "TYPE": 2,
+    "LENGTH": 10,
+    "VARNUM": 3,
+    "LABEL": "",
+    "FORMAT": ""
+  },
+  {
+    "NAME": "FOLDER",
+    "TYPE": 2,
+    "LENGTH": 4,
+    "VARNUM": 4,
+    "LABEL": "",
+    "FORMAT": ""
+  },
+  {
+    "NAME": "FOLDERL",
+    "TYPE": 2,
+    "LENGTH": 23,
+    "VARNUM": 5,
+    "LABEL": "",
+    "FORMAT": ""
+  },
+  {
+    "NAME": "IT_ECREFID",
+    "TYPE": 2,
+    "LENGTH": 5,
+    "VARNUM": 6,
+    "LABEL": "",
+    "FORMAT": ""
+  },
+  {
+    "NAME": "DRUGAD",
+    "TYPE": 2,
+    "LENGTH": 12,
+    "VARNUM": 7,
+    "LABEL": "",
+    "FORMAT": ""
+  },
+  {
+    "NAME": "IT_ECSTDAT",
+    "TYPE": 2,
+    "LENGTH": 16,
+    "VARNUM": 8,
+    "LABEL": "",
+    "FORMAT": ""
+  },
+  {
+    "NAME": "IT_ECENDAT",
+    "TYPE": 2,
+    "LENGTH": 13,
+    "VARNUM": 9,
+    "LABEL": "",
+    "FORMAT": ""
+  },
+  {
+    "NAME": "IT_ECDSTXT",
+    "TYPE": 1,
+    "LENGTH": 8,
+    "VARNUM": 10,
+    "LABEL": "",
+    "FORMAT": ""
+  },
+  {
+    "NAME": "IT_ECDOSU",
+    "TYPE": 2,
+    "LENGTH": 11,
+    "VARNUM": 11,
+    "LABEL": "",
+    "FORMAT": ""
+  },
+  {
+    "NAME": "DOSFM",
+    "TYPE": 2,
+    "LENGTH": 7,
+    "VARNUM": 12,
+    "LABEL": "",
+    "FORMAT": ""
+  },
+  {
+    "NAME": "DOSFRQ",
+    "TYPE": 2,
+    "LENGTH": 7,
+    "VARNUM": 13,
+    "LABEL": "",
+    "FORMAT": ""
+  },
+  {
+    "NAME": "IT_ECROUTE",
+    "TYPE": 2,
+    "LENGTH": 13,
+    "VARNUM": 14,
+    "LABEL": "",
+    "FORMAT": ""
+  }
+]
